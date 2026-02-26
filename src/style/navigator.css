@@ -1,0 +1,27 @@
+.navigator {
+    display: flex;
+    justify-content: space-between;
+    padding: 0 2% 0 2%;
+    position: fixed;
+    background: rgb(103, 205, 103);
+    top: 0;
+    left: 0;
+    right: 0;
+}
+
+.nav-button {
+    background: no-repeat center url("C:\Users\Oscar\Documents\Edx Excercises\React-Projects\Paradise-nursery\frontend\src\assets\shopping-cart-228.svg");
+    text-align: center;
+    font-size: 30px;
+    border: none;
+    color: rgb(208, 19, 19);
+    flex: 1 1 4%;
+}
+
+.nav-title {
+    flex: 1 1 48%;
+}
+
+.nav-plants {
+    flex: 1 1 48%;
+}

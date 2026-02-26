@@ -1,0 +1,28 @@
+.welcome-container {
+    display: flex;
+    position: absolute;
+    top: 0;
+    right: 0;
+    left: 0;
+    height: 100%;
+    justify-content: space-around;
+    align-items: center;
+    background: url("C:\Users\Oscar\Documents\Edx Excercises\React-Projects\Paradise-nursery\frontend\src\assets\thumb-1920-1347850.png");
+    padding: 0 20px 0 20px;
+}
+
+.welcome-getstarted {
+    flex: 1 1 40%;
+    text-align: center;
+}
+
+.welcome-description {
+    flex: 1 1 60%;
+    text-align: justify;
+    font-size: larger;
+    font-weight: bolder;
+}
+
+hr {
+    width: 150px;
+}
